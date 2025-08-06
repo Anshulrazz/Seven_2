@@ -1,0 +1,55 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logs/.810ae2e25a10be335f687e6a05b72a39c8069a5f-audit.json",
+    "files": [
+        {
+            "date": 1751932803707,
+            "name": "logs/security-2025-07-08.log",
+            "hash": "7bcf93f0417726dc0385c42537572d326eaaee1ab68b08bd078aa3e47308018d"
+        },
+        {
+            "date": 1752019202027,
+            "name": "logs/security-2025-07-09.log",
+            "hash": "0c154b0a8b2705b545a21cb684721d9b904d76787603712b7f9dd1627ab80742"
+        },
+        {
+            "date": 1752105601337,
+            "name": "logs/security-2025-07-10.log",
+            "hash": "a4d3f133b3f4a5341a29663359fdfe7bf623c727b99fbf2815679e7a2306f35e"
+        },
+        {
+            "date": 1752192000044,
+            "name": "logs/security-2025-07-11.log",
+            "hash": "53bebeba45444d96576248e3a9b99c12fc149d38e0bef0983e15bbee9f01ccda"
+        },
+        {
+            "date": 1752772592719,
+            "name": "logs/security-2025-07-17.log",
+            "hash": "d4e67131edcab94c05d16359f5f502d13c713699d30ad0ebc1bf0048b8711bda"
+        },
+        {
+            "date": 1752796806057,
+            "name": "logs/security-2025-07-18.log",
+            "hash": "26e1c0d6262d3c14db28279d23c1ef695b3426edf641c14d1aff195799c783b5"
+        },
+        {
+            "date": 1752883200019,
+            "name": "logs/security-2025-07-19.log",
+            "hash": "889457cc275f7f04f94d83643accb8e90fcf97a4b6b2228e8e117c82a944c7ff"
+        },
+        {
+            "date": 1753377268572,
+            "name": "logs/security-2025-07-24.log",
+            "hash": "034777fcd3caea209994d59087b6055168254e1ddccadac1277af43a7482b833"
+        },
+        {
+            "date": 1754474974680,
+            "name": "logs/security-2025-08-06.log",
+            "hash": "d40554e5d6d763d9288b5395e156136e62b3a464296d8aef7858f66f68789a13"
+        }
+    ],
+    "hashType": "sha256"
+}
